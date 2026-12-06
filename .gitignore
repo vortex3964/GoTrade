@@ -29,6 +29,11 @@ go.work.sum
 # env file
 .env
 
+# local build/launcher artifacts
+.gotrade/
+bin/
+dist/
+
 # Editor/IDE
 # .idea/
 # .vscode/
